@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sweet Crumbs Bakery - Freshly Baked Happiness Every Day. Artisan breads, custom cakes, and delicious pastries.">
+    <title>Sweet Crumbs Bakery | Artisan Breads & Custom Cakes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="header" id="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">Sweet Crumbs<br><span>Bakery</span></a>
+            <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Menu">
+                <i class="fas fa-bars"></i>
+            </button>
+            <nav class="nav" id="nav">
+                <ul class="nav-list">
+                    <li><a href="#about">Our Story</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#specials">Daily Specials</a></li>
+                    <li><a href="#custom-cakes">Custom Cakes</a></li>
+                    <li><a href="#reviews">Reviews</a></li>
+                    <li><a href="#visit">Visit Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 1. Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg"></div>
+        <div class="container hero-content">
+            <h1 class="hero-title">Sweet Crumbs Bakery</h1>
+            <p class="hero-tagline">Freshly Baked Happiness Every Day</p>
+            <div class="hero-actions">
+                <a href="#" class="btn btn-primary btn-whatsapp"><i class="fab fa-whatsapp"></i> Order on WhatsApp</a>
+                <a href="#" class="btn btn-primary btn-zomato">Order on Zomato</a>
+                <a href="#" class="btn btn-primary btn-swiggy">Order on Swiggy</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. About the Bakery -->
+    <section class="about section" id="about">
+        <div class="container about-container">
+            <div class="about-text">
+                <h2 class="section-title">Our Story</h2>
+                <div class="title-separator"></div>
+                <p>Born from a deep love for European baking traditions, Sweet Crumbs Bakery brings the authentic taste of artisan craftsmanship right to your neighborhood. Every morning before dawn, our master bakers fold, knead, and craft our offerings using only the finest, freshest ingredients.</p>
+                <p>We believe in the magic of handmade goods—from our slow-fermented artisan breads to our delicate, intricately piped handmade cakes. Every bite is designed to bring you comfort, joy, and freshly baked happiness.</p>
+            </div>
+            <div class="about-image-wrapper">
+                <img src="assets/bread.png" alt="Fresh artisan bread" class="about-image">
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Our Menu -->
+    <section class="menu section bg-light" id="menu">
+        <div class="container">
+            <h2 class="section-title text-center">Our Menu</h2>
+            <div class="title-separator mx-auto"></div>
+            
+            <div class="menu-grid">
+                <!-- Menu Card 1 -->
+                <div class="menu-card">
+                    <div class="menu-img-wrapper">
+                        <img src="assets/cake.png" alt="Cakes" class="menu-img">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Custom Cakes</h3>
+                        <p class="menu-desc">Hand-crafted celebrations starting at</p>
+                        <span class="menu-price">$45.00</span>
+                    </div>
+                </div>
+                <!-- Menu Card 2 -->
+                <div class="menu-card">
+                    <div class="menu-img-wrapper">
+                        <img src="assets/pastry.png" alt="Pastries" class="menu-img">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Flaky Pastries</h3>
+                        <p class="menu-desc">Layered perfection with fresh fillings</p>
+                        <span class="menu-price">$4.50</span>
+                    </div>
+                </div>
+                <!-- Menu Card 3 -->
+                <div class="menu-card">
+                    <div class="menu-img-wrapper">
+                        <img src="assets/cupcake.png" alt="Cupcakes" class="menu-img">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Artisan Cupcakes</h3>
+                        <p class="menu-desc">Delightful swirls of buttercream joy</p>
+                        <span class="menu-price">$3.75</span>
+                    </div>
+                </div>
+                <!-- Menu Card 4 -->
+                <div class="menu-card">
+                    <div class="menu-img-wrapper">
+                        <img src="assets/bread.png" alt="Artisan Breads" class="menu-img">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Artisan Breads</h3>
+                        <p class="menu-desc">Slow-fermented sourdough classics</p>
+                        <span class="menu-price">$6.00</span>
+                    </div>
+                </div>
+                <!-- Menu Card 5 -->
+                <div class="menu-card">
+                    <div class="menu-img-wrapper">
+                        <img src="assets/cookies.png" alt="Cookies & Desserts" class="menu-img">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Cookies & Desserts</h3>
+                        <p class="menu-desc">Warm, gooey chocolate chip goodness</p>
+                        <span class="menu-price">$2.50</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Daily Fresh Specials -->
+    <section class="specials section" id="specials">
+        <div class="container">
+            <h2 class="section-title text-center">Daily Baked Specials</h2>
+            <div class="title-separator mx-auto"></div>
+            <p class="text-center section-subtitle">Get them before they're gone! Baked fresh every morning.</p>
+
+            <div class="specials-grid">
+                <div class="special-item">
+                    <img src="assets/croissant.png" alt="Butter Croissant">
+                    <div class="special-content">
+                        <h3>Classic Butter Croissant</h3>
+                        <p>Light, airy, and perfectly flaky.</p>
+                    </div>
+                </div>
+                <div class="special-item">
+                    <img src="assets/brownie.png" alt="Fudgy Brownie"> <!-- Fallback to menu_cake.png -->
+                    <div class="special-content">
+                        <h3>Decadent Fudge Brownie</h3>
+                        <p>Rich, dark chocolate with an extra gooey center.</p>
+                    </div>
+                </div>
+                <div class="special-item">
+                    <img src="assets/muffin.png" alt="Blueberry Muffin">
+                    <div class="special-content">
+                        <h3>Wild Blueberry Muffin</h3>
+                        <p>Bursting with berries and topped with sweet streusel.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Custom Cake Order Section -->
+    <section class="custom-cakes section bg-warm" id="custom-cakes">
+        <div class="container order-container">
+            <div class="order-form-wrapper">
+                <h2 class="section-title">Design Your Dream Cake</h2>
+                <div class="title-separator"></div>
+                <p class="form-intro">Perfect for birthdays, weddings, or just because. Fill out the form below and we'll get back to you with a quote.</p>
+                
+                <form id="cakeForm" class="cake-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" required placeholder="John Doe">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" required placeholder="(123) 456-7890">
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="flavor">Cake Flavor *</label>
+                            <select id="flavor" required>
+                                <option value="" disabled selected>Select a flavor</option>
+                                <option value="vanilla">Classic Vanilla Bean</option>
+                                <option value="chocolate">Decadent Chocolate</option>
+                                <option value="red_velvet">Red Velvet</option>
+                                <option value="lemon">Lemon Raspberry</option>
+                                <option value="carrot">Spiced Carrot Cake</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="size">Cake Size *</label>
+                            <select id="size" required>
+                                <option value="" disabled selected>Select size</option>
+                                <option value="6inch">6" Round (Serves 8-10)</option>
+                                <option value="8inch">8" Round (Serves 15-20)</option>
+                                <option value="10inch">10" Round (Serves 25-30)</option>
+                                <option value="half_sheet">Half Sheet (Serves ~50)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="pickup">Pickup Date *</label>
+                            <input type="date" id="pickup" required>
+                        </div>
+                        <div class="form-group file-group">
+                            <label for="reference">Upload Reference Image</label>
+                            <div class="file-upload">
+                                <i class="fas fa-cloud-upload-alt"></i>
+                                <span>Choose a file</span>
+                                <input type="file" id="reference" accept="image/*">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Special Message on Cake</label>
+                        <input type="text" id="message" placeholder="e.g., Happy Birthday Sarah!" maxlength="50">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="notes">Additional Design Notes</label>
+                        <textarea id="notes" rows="3" placeholder="Colors, themes, or dietary restrictions..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-secondary btn-block">Request Quote</button>
+                </form>
+            </div>
+            <div class="order-image-wrapper">
+                <img src="assets/cake.png" alt="Custom Wedding Cake" class="floating-img">
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Customer Reviews -->
+    <section class="reviews section" id="reviews">
+        <div class="container">
+            <h2 class="section-title text-center">What Our Customers Say</h2>
+            <div class="title-separator mx-auto"></div>
+            
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-text">"Sweet Crumbs made my wedding cake and it was absolutely stunning. Not only did it look beautiful, but the vanilla bean flavor was out of this world. Highly recommend!"</p>
+                    <p class="review-author">— Emily R.</p>
+                </div>
+                <div class="review-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-text">"I come here every Saturday morning for their artisan sourdough and flaky croissants. It truly feels like stepping into a little bakery in Paris. Best spot in town."</p>
+                    <p class="review-author">— Marcus T.</p>
+                </div>
+                <div class="review-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="review-text">"The gooey chocolate chip cookies have become an addiction for my family. We also regularly order their daily specials on Swiggy when we want a treat."</p>
+                    <p class="review-author">— Sarah J.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Visit Us -->
+    <section class="visit section bg-light" id="visit">
+        <div class="container visit-container">
+            <div class="visit-info">
+                <h2 class="section-title">Visit Us</h2>
+                <div class="title-separator"></div>
+                
+                <div class="info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <h3>Our Location</h3>
+                        <p>123 Baker Street<br>Artisan District, NY 10001</p>
+                    </div>
+                </div>
+                
+                <div class="info-item">
+                    <i class="fas fa-clock"></i>
+                    <div>
+                        <h3>Opening Hours</h3>
+                        <p>Mon - Fri: 6:00 AM - 6:00 PM<br>Sat - Sun: 7:00 AM - 4:00 PM</p>
+                    </div>
+                </div>
+                
+                <div class="info-item">
+                    <i class="fas fa-phone-alt"></i>
+                    <div>
+                        <h3>Contact Info</h3>
+                        <p>Phone: (555) 123-4567<br>Email: hello@sweetcrumbs.com</p>
+                    </div>
+                </div>
+            </div>
+            <div class="visit-map">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.617540700547!2d-74.00840508428612!3d40.748439943323034!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259a4bb3cf655%3A0x6338fb24deeead72!2sChelsea%20Market!5e0!3m2!1sen!2sus!4v1683405370217!5m2!1sen!2sus" width="100%" height="100%" style="border:0; min-height: 400px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo footer-logo">Sweet Crumbs<br><span>Bakery</span></a>
+                <p class="footer-desc">Traditional European baking meets modern artisan flair. Freshly baked happiness every day.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#about">Our Story</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#custom-cakes">Custom Cakes</a></li>
+                    <li><a href="#reviews">Reviews</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-actions">
+                <h3>Order Now</h3>
+                <div class="footer-buttons">
+                    <a href="#" class="btn btn-sm btn-whatsapp"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+                    <a href="#" class="btn btn-sm btn-zomato">Zomato</a>
+                    <a href="#" class="btn btn-sm btn-swiggy">Swiggy</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container text-center">
+                <p>&copy; 2026 Sweet Crumbs Bakery. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
